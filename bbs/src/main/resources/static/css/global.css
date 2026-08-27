@@ -1,0 +1,145 @@
+html {
+	height: 100%;
+}
+
+body {
+	background: #e6e6fa;
+	font-family: arial, STHeiti, 'Microsoft YaHei', \5b8b\4f53;
+	font-size: 14px;
+	height: 100%;
+}
+
+.nk-container {
+	position: relative;
+	height: auto;
+	min-height: 100%;
+}
+
+.container {
+	width: 960px;
+	padding: 0;
+}
+
+header .navbar-brand {
+	background: url('https://image.baidu.com/search/detail?adpicid=0&b_applid=10768063709634169047&bdtype=0&commodity=&copyright=&cs=4211595470%2C1415450391&di=7565560840087142401&fr=click-pic&fromurl=https%253A%252F%252Fwww.bilibili.com%252Fvideo%252FBV1qwcZeDEmY&gsm=1e&hd=&height=0&hot=&ic=&ie=utf-8&imgformat=&imgratio=&imgspn=0&is=0%2C0&isImgSet=&latest=&lid=&lm=&objurl=https%253A%252F%252Fi1.hdslb.com%252Fbfs%252Farchive%252Fb8d75d769ac1406cdde46bc13ec6d3b765362177.jpg&os=3850520671%2C1041559887&pd=image_content&pi=0&pn=0&rn=1&simid=4294867352%2C814172860&tn=baiduimagedetail&width=0&word=%E9%80%A0%E6%A2%A6%E5%B8%88logo%E5%9B%BE%E7%89%87&z=') no-repeat;
+	background-size: 147px 42px;
+	width: 147px;
+	height: 42px;
+	margin: 5px 15px 5px 0;
+}
+
+header .navbar {
+	padding: 5px 0;
+	font-size: 16px;
+}
+
+header .badge {
+	position: absolute;
+	top: -3px;
+	left: 33px;
+}
+
+footer {
+	padding: 20px 0;
+	font-size: 12px;
+	position: absolute;
+	bottom: 0;
+	width: 100%;
+}
+
+footer .qrcode {
+	text-align: center;
+}
+
+footer .detail-info{
+	border-left: 1px solid #888;
+}
+
+footer .company-info li {
+	padding-left: 16px;
+	margin: 4px 0;
+}
+
+.main {
+	padding: 20px 0;
+	padding-bottom: 200px;
+}
+
+.main .container {
+	background: #fff;
+	padding: 20px;
+}
+
+i {
+	font-style: normal;
+}
+
+u {
+	text-decoration: none;
+}
+
+b {
+	font-weight: normal;
+}
+
+a {
+	color: #000;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+.font-size-12 {
+	font-size: 12px;
+}
+.font-size-14 {
+	font-size: 14px;
+}
+.font-size-16 {
+	font-size: 16px;
+}
+.font-size-18 {
+	font-size: 18px;
+}
+.font-size-20 {
+	font-size: 20px;
+}
+.font-size-22 {
+	font-size: 20px;
+}
+.font-size-24 {
+	font-size: 20px;
+}
+
+.hidden {
+	display: none;
+}
+
+.rt-0 {
+	right: 0;
+	top: 0;
+}
+
+.square {
+	display: inline-block;
+	width: 7px;
+	height: 7px;
+	background: #D8BFD8;
+	margin-bottom: 2px;
+	margin-right: 3px;
+}
+
+.bg-gray {
+	background: #eff0f2;
+}
+
+.user-header {
+	width: 50px;
+	height: 50px;
+}
+
+em {
+	font-style: normal;
+	color: red;
+}
